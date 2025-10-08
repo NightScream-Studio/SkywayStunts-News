@@ -1,0 +1,16 @@
+{
+  "news": [
+    {
+      "title": "New Map Released!",
+      "body": "Explore the desert track with hidden shortcuts.",
+      "date": "2025-10-08",
+      "imageUrl": "https://raw.githubusercontent.com/username/MyGameNews/main/images/desert.png"
+    },
+    {
+      "title": "Halloween Event Coming Soon!",
+      "body": "Collect pumpkins to unlock rewards.",
+      "date": "2025-10-15",
+      "imageUrl": "https://raw.githubusercontent.com/username/MyGameNews/main/images/halloween.png"
+    }
+  ]
+}
